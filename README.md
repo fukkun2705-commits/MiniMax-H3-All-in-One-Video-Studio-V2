@@ -12,6 +12,16 @@ V2では、高解像度化、長尺動画の省メモリ処理、顔補正、生
 
 V2 is an integrated workflow for four MiniMax H3 video generation modes. It provides a dedicated Scene Editor, up to seven clips per Part, AV Motion Context continuation, tiled 2D Latent Upscale + Pass2, RTX Video Super Resolution, Face Refine and Audio Refine. The workflow is designed around practical local generation on a 12GB VRAM GPU.
 
+## 🎬 Video Tutorial / 動画解説
+
+Watch the YouTube tutorial for an overview of V2, 
+installation instructions, new features and video generation examples.
+
+V2の新機能、導入方法、操作手順、生成サンプルを動画で解説しています。
+
+▶ **[Watch the YouTube Tutorial](https://youtu.be/VVJJfpyJcIE)**
+
+
 ![MiniMax H3 – All-in-One Video Studio V2 workflow](workflow.png)
 
 ## Download / ダウンロード
